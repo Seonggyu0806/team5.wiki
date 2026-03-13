@@ -53,5 +53,15 @@
 ---
 
 ## 👨‍💻 6. 프로젝트 팀원 (Contributors)
-* **박성규**: Java Spring Boot API 개발, DB 설계, OpenAI/Tess4J/Jsoup 연동, AI 파인튜닝 데이터셋 가공, AWS 서버 배포
-* **[팀원 이름]**: Vue.js 기반 프론트엔드 개발, UI/UX 설계, 백엔드 REST API 통신 연동 및 배포
+
+## 👨‍💻 6. 프로젝트 팀원 및 역할 분담 (Contributors)
+
+총 5인의 팀원이 프론트엔드, 백엔드, AI/데이터 파트로 역할을 세분화하여 프로젝트를 진행합니다.
+
+| 이름 | 담당 파트 | 주요 역할 및 담당 업무 |
+| :--- | :--- | :--- |
+| **[팀원 1 이름]** | **Frontend Lead** | • 전체 웹 서비스 UI/UX 디자인 및 기획<br>• Vue.js 컴포넌트(Header, Footer, Main 등) 구조 설계<br>• 메인 진단 페이지, 입력창, 이미지 업로드 UI 구현 |
+| **[팀원 2 이름]** | **Frontend & API** | • AI 사이버 보안 챗봇 전용 UI(실시간 채팅창) 구현<br>• Vuex 또는 Pinia를 활용한 프론트엔드 전역 상태 관리<br>• Axios 활용 백엔드 REST API 비동기 통신 연동 |
+| **[팀원 3 이름]** | **Backend Core** | • Java Spring Boot 프로젝트 환경 세팅 및 아키텍처 구축<br>• 프론트엔드 연동용 RESTful API 명세서 작성 및 엔드포인트 개발<br>• Spring Security 적용 및 전역 예외 처리(Global Exception) |
+| **[팀원 4 이름]** | **Backend & Infra** | • Spring Data JPA 활용 DB 스키마 및 테이블 연관관계 설계<br>• AWS(EC2, RDS) 등 클라우드 서버 인프라 구축 및 통합 배포<br>• 팀 GitHub 레포지토리 관리 및 브랜치 전략(Git Flow) 수립 |
+| **[팀원 5 이름]** | **AI & Data Eng.** | • OpenAI 파인튜닝용 피싱/진술서 데이터 수집 및 전처리(JSONL)<br>• Jsoup/Python 활용 KISA 최신 보안 뉴스 웹 크롤링(RAG) 구축<br>• 백엔드 내 Tess4J(OCR) 및 AI 모델 API 연동 모듈 통합 |
