@@ -52,7 +52,6 @@
 
 ---
 
-## 👨‍💻 6. 프로젝트 팀원 (Contributors)
 
 ## 👨‍💻 6. 프로젝트 팀원 및 역할 분담 (Contributors)
 
