@@ -47,3 +47,6 @@ sequenceDiagram
     Note over Chatbot, App: 4. 종료 및 기록
     Chatbot->>App: 대화 내용 저장
     App->>User: 대응 완료 및 마이페이지 기록 확인 안내
+
+
+
