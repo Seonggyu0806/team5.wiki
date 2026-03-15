@@ -49,9 +49,6 @@ sequenceDiagram
     App->>User: 대응 완료 및 마이페이지 기록 확인 안내
 ```
 
-# 🗄️ SafeGuard AI 데이터베이스 스키마
-
-본 문서는 SafeGuard AI 서비스의 데이터베이스 테이블 구조 및 관계(Relationships)를 정의합니다.
 
 ## 📊 ER 다이어그램 (ERD)
 
