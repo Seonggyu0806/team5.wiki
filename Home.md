@@ -1,8 +1,8 @@
-#  SafeGuard AI
+#  돈킴이
 
 > **안전한 웹 환경을 위한 AI 기반 피싱 탐지 플랫폼**
 
-SafeGuard AI는 인공지능을 활용하여 피싱 사이트 및 악성 링크를 실시간으로 탐지하고 차단하여 사용자의 안전을 보호하는 웹 서비스입니다.
+돈킴이는 인공지능을 활용하여 피싱 사이트 및 악성 링크를 실시간으로 탐지하고 차단하여 사용자의 안전을 보호하는 웹 서비스입니다.
 
 ##  핵심 기능
 * **실시간 피싱 탐지:** AI 모델을 통한 웹사이트 및 URL 위험도 분석
@@ -23,7 +23,7 @@ SafeGuard AI는 인공지능을 활용하여 피싱 사이트 및 악성 링크�
 ## 위키 목차 (Wiki Index)
 상세한 프로젝트 문서는 아래 링크에서 확인할 수 있습니다.
 
-* [기획 및 요구사항 정의서](링크 입력)
+* [기획 및 요구사항 정의서](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C--sequence-diagram)
 * [🎨 UI/UX 디자인 (Figma)](링크 입력)
 * [💻 핵심 서비스 흐름도](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%95%B5%EC%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84-sequence-diagram)
 * [🗄️ 백엔드 API 명세서](https://www.notion.so/API-322fc91a1e9280aa8b1bd86be563b7f6)
