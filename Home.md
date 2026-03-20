@@ -25,7 +25,7 @@ SafeGuard AI는 인공지능을 활용하여 피싱 사이트 및 악성 링크�
 
 * [기획 및 요구사항 정의서](링크 입력)
 * [🎨 UI/UX 디자인 (Figma)](링크 입력)
-* [💻 기능구현 설계도]
+* [💻 핵심 서비스 흐름도](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%95%B5%EC%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84-sequence-diagram)
 * [🗄️ 백엔드 API 명세서](https://www.notion.so/API-322fc91a1e9280aa8b1bd86be563b7f6)
 * [💾 DB스키마 ](https://github.com/Seonggyu0806/team5/wiki/2-week#er-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-erd)
 * [📝 주간 회의록](링크 입력)
