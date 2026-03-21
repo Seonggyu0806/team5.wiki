@@ -94,7 +94,7 @@ graph TD
 sequenceDiagram
     autonumber
     actor User as 사용자
-    participant App as SafeGuard AI 앱/웹
+    participant App as 돈킴이 앱/웹
     participant AI as 파인튜닝된 분석 AI
     participant Chatbot as 상담 챗봇
     Note over User,App: 1. 진단 요청 단계
