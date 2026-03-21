@@ -102,7 +102,7 @@ sequenceDiagram
     App->>AI: 데이터 분석 요청 (OCR/STT 결과 전달)
     Note over AI,App: 2. 정밀 분석 단계
     AI-->>App: 분석 결과 전송 (피싱 확률 %, 유형 분류)
-    App->>User: 결과 리포트 표시 (예: "95% 확률로 사칭 피싱입니다") 및 대화 내용 진단결과 시각적 제공
+    App->>User: 결과 리포트 표시 (예: "95% 확률로 사칭 피싱입니다") 및 대화 내용 진단결과 챗형식으로 제공
     Note over User,Chatbot: 3. 심층 상담 단계
     User->>App: "추가 질문" 슬라이드 챗형식 제공 (챗봇 창 열림)
     App->>Chatbot: 진단 결과 공유 (Context 전달)
