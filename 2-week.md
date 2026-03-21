@@ -117,51 +117,52 @@ sequenceDiagram
 
 ```mermaid
 erDiagram
-    MEMBER ||--o{ DIAGNOSIS_RECORD : "has"
-    MEMBER ||--o{ BLOCK_LIST : "manages"
-    MEMBER ||--o{ CHAT_SESSION : "participates"
-    DIAGNOSIS_RECORD ||--|| CHAT_SESSION : "leads to"
-    CHAT_SESSION ||--o{ CHAT_MESSAGE : "contains"
-
-    MEMBER {
-        bigint member_id PK "사용자 고유 식별자"
-        varchar email UK "로그인 ID (이메일)"
-        varchar password "암호화된 비밀번호"
-        varchar name "사용자 이름"
-        datetime created_at "가입일시"
+    USERS {
+        INT user_id PK "사용자 고유 번호"
+        VARCHAR username "사용자 이름/닉네임"
+        VARCHAR email "이메일 (아이디)"
+        VARCHAR password_hash "암호화된 비밀번호"
+        TIMESTAMP created_at "가입일시"
+    }
+    
+    DIAGNOSES {
+        INT diagnosis_id PK "진단 고유 번호"
+        INT user_id FK "요청한 사용자 ID"
+        ENUM input_type "URL, PHONE, IMAGE, VOICE"
+        TEXT input_data "분석할 원본 데이터"
+        ENUM status "PENDING, ANALYZING, COMPLETED"
+        DECIMAL phishing_probability "피싱 확률"
+        VARCHAR phishing_type "피싱 유형"
+        TIMESTAMP created_at "진단 요청일시"
+    }
+    
+    CHAT_SESSIONS {
+        INT session_id PK "채팅방 고유 번호"
+        INT user_id FK "참여 사용자 ID"
+        INT diagnosis_id FK "연결된 진단 ID"
+        TIMESTAMP created_at "채팅방 생성일시"
+    }
+    
+    CHAT_MESSAGES {
+        INT message_id PK "메시지 고유 번호"
+        INT session_id FK "속한 채팅방 ID"
+        ENUM sender_type "USER, SYSTEM, CHATBOT"
+        TEXT message_content "메시지 내용"
+        TIMESTAMP sent_at "메시지 전송일시"
+    }
+    
+    BLOCK_LISTS {
+        INT block_id PK "차단 내역 고유 번호"
+        INT user_id FK "사용자 ID"
+        VARCHAR blocked_value "차단한 번호/URL"
+        TEXT block_reason "차단 사유 및 메모"
+        TIMESTAMP created_at "차단 설정일시"
     }
 
-    DIAGNOSIS_RECORD {
-        bigint record_id PK "진단 기록 고유 ID"
-        bigint member_id FK "진단 요청자"
-        varchar input_type "URL, PHONE, IMAGE_OCR, VOICE_STT"
-        text input_data "입력된 원본 데이터 또는 추출된 텍스트"
-        decimal probability "피싱 확률 (%)"
-        varchar phishing_type "AI가 분류한 피싱 유형"
-        text reason "피싱 판단 근거"
-        datetime created_at "진단 일시"
-    }
-
-    CHAT_SESSION {
-        bigint session_id PK "대화방 고유 ID"
-        bigint record_id FK, UK "어떤 진단에 대한 상담인지 (1:1)"
-        bigint member_id FK "대화 참여자"
-        datetime started_at "상담 시작 일시"
-    }
-
-    CHAT_MESSAGE {
-        bigint message_id PK "메시지 고유 ID"
-        bigint session_id FK "속한 대화방 ID"
-        varchar sender "발신자 구분 (USER / AI)"
-        text content "실제 대화 내용"
-        datetime created_at "메시지 전송 시간"
-    }
-
-    BLOCK_LIST {
-        bigint block_id PK "차단 기록 고유 ID"
-        bigint member_id FK "차단 설정한 사용자"
-        varchar block_type "차단 유형 (PHONE / URL)"
-        varchar block_value "차단된 번호나 링크 값"
-        datetime created_at "차단 등록 일시"
-    }
+    %% 테이블 간의 관계(Relationships) 정의
+    USERS ||--o{ DIAGNOSES : "요청 (1:N)"
+    USERS ||--o{ CHAT_SESSIONS : "참여 (1:N)"
+    USERS ||--o{ BLOCK_LISTS : "관리 (1:N)"
+    DIAGNOSES ||--|| CHAT_SESSIONS : "진단-채팅 연결 (1:1)"
+    CHAT_SESSIONS ||--o{ CHAT_MESSAGES : "메시지 포함 (1:N)"
 ```
