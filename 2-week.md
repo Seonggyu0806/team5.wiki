@@ -10,6 +10,7 @@
 | 홈 화면 (Depth 1) | 세부 기능 (Depth 2) | 메인 콘텐츠 영역 |
 | :--- | :--- | :--- |
 | **진단 및 조회 센터** | URL 피싱 분석<br>전화번호 조회<br>음성 녹음 검사 | - 선택한 기능의 입력 폼, 결과 및 안내 문구 표시<br>- OCR 기능으로 이미지 제출<br>- STT 기능으로 음성 검사 |
+| **대시보드** | 진단 통계 및 트렌드 확인 | - 진단 타입별 통계<br>- 위험도 분포<br>- 최근 7일 트렌드 |
 | **필터링 관리** | 의심 전화번호 차단 | - 전화/링크 차단 권장 내역<br>- 권장 차단 내역 관리 |
 | **마이 페이지** | 내 정보<br>분석 이력 조회<br>대화 이력 조회 | - 사용자 정보 보기<br>- AI 대화 내역 보기<br>- 조회 내역 보기 |
 
@@ -30,7 +31,7 @@ graph TD
   classDef content fill:#fff,stroke:#dee2e6,color:#6c757d,rx:2,ry:2;
 
   %% 1. Root: Project Definition
-  SafeGuardAI(🪙🛡️ 돈킴이 프로젝트<br/>지능형 웹 기반 올인원 피싱 대응 플랫폼)
+  돈킴이(🪙🛡️ 돈킴이 프로젝트<br/>지능형 웹 기반 올인원 피싱 대응 플랫폼)
 
   %% 2. Requirements & Purpose (from image_1.png)
   subgraph Project_Rationale [프로젝트 선정 이유 및 목적]
@@ -39,13 +40,13 @@ graph TD
     Goal2[통합형 방어 체계 부재] --> Value2[진단, 원인 분석, 사후 대처 통합 솔루션]
     Goal3[사용자 맞춤형 정보 제공] --> Value3[ 파인튜닝된 AI 기반의 정밀 진단과 대화형 챗봇 상담을 결합하여 비전문가도 쉽게 피싱에 대응]
   end
-  Project_Rationale -.-> SafeGuardAI
+  Project_Rationale -.-> 돈킴이
 
   %% 3. Main Menu Structure (Depth 1) (from image_2.png)
-  SafeGuardAI ===> Menu1(🏠 홈 화면)
-  SafeGuardAI ===> Menu2(🔍 진단 및 조회 센터)
-  SafeGuardAI ===> Menu3(🛑 필터링 관리)
-  SafeGuardAI ===> Menu4(👤 마이 페이지)
+  돈킴이 ===> Menu1(📊 대시보드)
+  돈킴이 ===> Menu2(🔍 진단 및 조회 센터)
+  돈킴이 ===> Menu3(🛑 필터링 관리)
+  돈킴이 ===> Menu4(👤 마이 페이지)
 
   %% 4. Detailed Functions (Depth 2) & Content Areas (from image_2.png)
   
@@ -79,13 +80,24 @@ graph TD
     Sub8 --> Sub8_C[AI 대화 내역 보기]
   end
 
+%% Dashboard Details
+  subgraph Dashboard [대시보드]
+    Menu1 --> Sub9[📊진단 타입별 통계]
+    Menu1 --> Sub10[⭕위험도 분포]
+    Menu1 --> Sub11[📈최근 7일간 트렌드]
+
+    Sub9 --> Sub9_C[피싱 유형 확인]
+    Sub10 --> Sub10_C[피싱 위험도 확인]
+    Sub11 --> Sub11_C[일자별 피싱 건수 확인]
+  end
+
   %% Formatting and Styling Assignments
-  class SafeGuardAI root;
+  class 돈킴이 root;
   class Goal1,Goal2,Goal3 goal;
   class Value1,Value2,Value3 value;
   class Menu1,Menu2,Menu3,Menu4 menu;
-  class Sub1,Sub2,Sub3,Sub4,Sub5,Sub6,Sub7,Sub8 func;
-  class Sub1_C,Sub3_C,Sub4_C,Sub5_C,Sub6_C,Sub7_C,Sub8_C content;
+  class Sub1,Sub2,Sub3,Sub4,Sub5,Sub6,Sub7,Sub8,Sub9,Sub10,Sub11 func;
+  class Sub1_C,Sub3_C,Sub4_C,Sub5_C,Sub6_C,Sub7_C,Sub8_C,Sub9_C,Sub10_C,Sub11_C content;
 ```
 ## 3.  핵심 서비스 흐름 (Sequence Diagram)
 
