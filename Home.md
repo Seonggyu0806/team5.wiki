@@ -23,9 +23,7 @@
 ## 위키 목차 (Wiki Index)
 상세한 프로젝트 문서는 아래 링크에서 확인할 수 있습니다.
 
-* [기획 및 요구사항 정의서](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C--sequence-diagram)
-* [🎨 UI/UX 디자인 (Figma)](https://www.figma.com/make/p2o7KQmZF0xkKtMKtQJYQX/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%9E%91%EC%97%85?t=lsb5zfWgsqVrhqqf-0&preview-route=%2Flogin)
+* [📝기획 및 요구사항 정의서](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C--sequence-diagram)
 * [💻 핵심 서비스 흐름도](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%95%B5%EC%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84-sequence-diagram)
 * [🗄️ 백엔드 API 명세서](https://www.notion.so/API-322fc91a1e9280aa8b1bd86be563b7f6)
-* [💾 DB스키마 ](https://github.com/Seonggyu0806/team5/wiki/2-week#er-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-erd)
-* [📝 주간 회의록](링크 입력)
+* [💾 DB스키마 ]()
