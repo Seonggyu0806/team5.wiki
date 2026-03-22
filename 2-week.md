@@ -76,9 +76,9 @@ graph TD
 
 %% Dashboard Details
   subgraph Dashboard [대시보드]
-    Menu1 --> Sub11[📈최근 7일간 트렌드]
+    Menu1 --> Sub11[📈최근 7일간 대시보드]
 
-    Sub11 --> Sub11_C[일자별 피싱 건수 확인]
+    Sub11 --> Sub11_C[신고 번호 순위도]
   end
 
   %% Formatting and Styling Assignments
