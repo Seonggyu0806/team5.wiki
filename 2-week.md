@@ -7,11 +7,10 @@
 돈킴이는 단순한 피싱 검사를 넘어, 파인튜닝된 AI 기반의 정밀 진단과 챗봇 상담을 결합한 통합 피싱 방지 플랫폼입니다.
 
 ###  기본 메뉴 구조
-| 홈 화면 (Depth 1) | 세부 기능 (Depth 2) | 메인 콘텐츠 영역 |
+| 홈 화면  | 세부 기능  | 메인 콘텐츠 영역 |
 | :--- | :--- | :--- |
 | **진단 및 조회 센터** | URL 피싱 분석<br>전화번호 조회<br>음성 녹음 검사 | - 선택한 기능의 입력 폼, 결과 및 안내 문구 표시<br>- OCR 기능으로 이미지 제출<br>- STT 기능으로 음성 검사 |
-| **대시보드** | 진단 통계 및 트렌드 확인 | - 진단 타입별 통계<br>- 위험도 분포<br>- 최근 7일 트렌드 |
-| **필터링 관리** | 의심 전화번호 차단 | - 전화/링크 차단 권장 내역<br>- 권장 차단 내역 관리 |
+| **대시보드** | 진단 통계 및 트렌드 확인 | - 최근 7일간 특정 신고 번호 순위도 |
 | **마이 페이지** | 내 정보<br>분석 이력 조회<br>대화 이력 조회 | - 사용자 정보 보기<br>- AI 대화 내역 보기<br>- 조회 내역 보기 |
 
 ---
@@ -45,7 +44,6 @@ graph TD
   %% 3. Main Menu Structure (Depth 1) (from image_2.png)
   돈킴이 ===> Menu1(📊 대시보드)
   돈킴이 ===> Menu2(🔍 진단 및 조회 센터)
-  돈킴이 ===> Menu3(🛑 필터링 관리)
   돈킴이 ===> Menu4(👤 마이 페이지)
 
   %% 4. Detailed Functions (Depth 2) & Content Areas (from image_2.png)
@@ -63,11 +61,7 @@ graph TD
     Sub4 --> Sub4_C[STT 기능으로 음성 검사 및 진단]
   end
 
-  %% Filtering Management Details
-  subgraph FilteringMgmt [필터링 관리]
-    Menu3 --> Sub5[🚫 의심 전화번호 차단]
-    Sub5 --> Sub5_C[전화/링크 차단 권장 내역 및 관리]
-  end
+
 
   %% My Page Details
   subgraph MyPage [마이 페이지]
@@ -82,12 +76,8 @@ graph TD
 
 %% Dashboard Details
   subgraph Dashboard [대시보드]
-    Menu1 --> Sub9[📊진단 타입별 통계]
-    Menu1 --> Sub10[⭕위험도 분포]
     Menu1 --> Sub11[📈최근 7일간 트렌드]
 
-    Sub9 --> Sub9_C[피싱 유형 확인]
-    Sub10 --> Sub10_C[피싱 위험도 확인]
     Sub11 --> Sub11_C[일자별 피싱 건수 확인]
   end
 
@@ -95,9 +85,9 @@ graph TD
   class 돈킴이 root;
   class Goal1,Goal2,Goal3 goal;
   class Value1,Value2,Value3 value;
-  class Menu1,Menu2,Menu3,Menu4 menu;
-  class Sub1,Sub2,Sub3,Sub4,Sub5,Sub6,Sub7,Sub8,Sub9,Sub10,Sub11 func;
-  class Sub1_C,Sub3_C,Sub4_C,Sub5_C,Sub6_C,Sub7_C,Sub8_C,Sub9_C,Sub10_C,Sub11_C content;
+  class Menu1,Menu2,Menu4 menu;
+  class Sub1,Sub2,Sub3,Sub4,Sub6,Sub7,Sub8,Sub11 func;
+  class Sub1_C,Sub3_C,Sub4_C,Sub6_C,Sub7_C,Sub8_C,Sub11_C content;
 ```
 ## 3.  핵심 서비스 흐름 (Sequence Diagram)
 
