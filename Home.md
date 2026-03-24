@@ -12,8 +12,9 @@
 ##  기술 스택 (Tech Stack)
 * **Frontend:** Vue.js, React
 * **Backend:** Spring Boot
-* **ETC:** Notion, Discord, Mermaid
+* **Architecture:** Mermaid
 * **Version Control:** GitHub
+* **ETC:** Notion, Discord
 
 ##  팀원 (Team)
 * **Frontend:** 박성규,송용욱 (다른 프론트엔드 팀원 이름)
