@@ -10,9 +10,9 @@
 * (여기에 추가적인 핵심 기능 1~2줄 작성)
 
 ##  기술 스택 (Tech Stack)
-* **Frontend:** Vue.js, React (실제 사용하는 프레임워크만 남기기)
+* **Frontend:** Vue.js, React
 * **Backend:** Spring Boot
-* **Design:** Figma
+* **ETC:** Notion, Discord, Mermaid
 * **Version Control:** GitHub
 
 ##  팀원 (Team)
