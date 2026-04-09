@@ -187,7 +187,7 @@ com.phishing
 
 ---
 
-## DTO 구조 (UserDto.java)
+**DTO 구조 (UserDto.java)**
 
 모든 DTO는 `UserDto` 클래스 안에 `static class` 로 관리합니다.
 
@@ -202,7 +202,7 @@ com.phishing
 
 ---
 
-## 공통 응답 형식
+**공통 응답 형식**
 
 모든 API는 아래 형식으로 응답합니다.
 
