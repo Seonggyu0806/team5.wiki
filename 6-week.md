@@ -49,5 +49,5 @@ riskScore?: number  // TODO [백엔드 연동]: riskScore(0~100) 추가 필요
 ```
 ---
 
-
+## 프론트 작업 최종
 [📝프론트 최종 위키](https://github.com/Seonggyu0806/team5/wiki/Front%E2%80%90end-work)
