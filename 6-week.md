@@ -46,7 +46,7 @@
 ```typescript
 // 백엔드 riskScore 추가 시 자동 전환됩니다
 riskScore?: number  // TODO [백엔드 연동]: riskScore(0~100) 추가 필요
-
+```
 ---
 
 
