@@ -63,6 +63,21 @@ riskScore?: number  // TODO [백엔드 연동]: riskScore(0~100) 추가 필요
 findByEmail(String email) | Optional<User> | 이메일로 유저 조회
 existsByEmail(String email) | boolean | 이메일 중복 확인 (true = 존재, false = 없음)
 
+<html>
+<body>
+<!--StartFragment--><h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Service (UserService.java)</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">비즈니스 로직을 처리합니다.</p>
+<div class="overflow-x-auto w-full px-2 mb-6">
+메서드 | 설명
+-- | --
+join(JoinRequest) | 이메일 중복 확인 → 비밀번호 암호화 → DB 저장
+login(LoginRequest) | 이메일 조회 → 비밀번호 확인 → JWT 토큰 발급
+getMyInfo(userId) | userId로 유저 조회 → 정보 반환
+withdraw(userId, WithdrawRequest) | 비밀번호 확인 → DB에서 유저 삭제
+
+</div><!--EndFragment-->
+</body>
+</html>
 </div>
 <h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">주요 처리 흐름</h3>
 <p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>회원가입</strong></p>
