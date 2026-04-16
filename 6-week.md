@@ -51,3 +51,40 @@ riskScore?: number  // TODO [백엔드 연동]: riskScore(0~100) 추가 필요
 
 ## 프론트 작업 최종
 [📝프론트 최종 위키](https://github.com/Seonggyu0806/team5/wiki/Front%E2%80%90end-work)
+
+# 백엔드 작업 내역
+<html>
+<body>
+<!--StartFragment--><h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Repository (UserRepository.java)</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">JpaRepository</code>를 상속받아 기본 CRUD 기능을 자동으로 제공합니다.</p>
+<div class="overflow-x-auto w-full px-2 mb-6">
+메서드 | 반환 타입 | 설명
+-- | -- | --
+findByEmail(String email) | Optional<User> | 이메일로 유저 조회
+existsByEmail(String email) | boolean | 이메일 중복 확인 (true = 존재, false = 없음)
+
+</div>
+<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">주요 처리 흐름</h3>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>회원가입</strong></p>
+<ol class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-decimal flex flex-col gap-1 pl-8 mb-3">
+<li class="whitespace-normal break-words pl-2">이메일 중복 확인 (<code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">existsByEmail</code>)</li>
+<li class="whitespace-normal break-words pl-2">비밀번호 BCrypt 암호화 (<code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">passwordEncoder.encode</code>)</li>
+<li class="whitespace-normal break-words pl-2">DB 저장 (<code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">userRepository.save</code>)</li>
+</ol>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>로그인</strong></p>
+<ol class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-decimal flex flex-col gap-1 pl-8 mb-3">
+<li class="whitespace-normal break-words pl-2">이메일로 유저 조회 (<code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">findByEmail</code>)</li>
+<li class="whitespace-normal break-words pl-2">비밀번호 일치 확인 (<code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">passwordEncoder.matches</code>)</li>
+<li class="whitespace-normal break-words pl-2">JWT accessToken 발급 (<code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">jwtUtil.generateToken</code>)</li>
+</ol>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>회원 탈퇴</strong></p>
+<ol class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-decimal flex flex-col gap-1 pl-8 mb-3">
+<li class="whitespace-normal break-words pl-2">userId로 유저 조회</li>
+<li class="whitespace-normal break-words pl-2">비밀번호 확인</li>
+<li class="whitespace-normal break-words pl-2">DB에서 삭제 (<code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">userRepository.delete</code>)</li>
+</ol>
+<blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300">
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">@Transactional</code> — DB 작업 중 오류 발생 시 자동 롤백
+<code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">@Transactional(readOnly = true)</code> — 조회 전용 트랜잭션 (성능 최적화)</p></blockquote><!--EndFragment-->
+</body>
+</html>
