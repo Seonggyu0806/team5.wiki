@@ -20,74 +20,83 @@
 파인튜닝된 AI의 정밀 분석 결과를 바탕으로, 끊김 없는 대화형 상담을 제공하는 핵심 아키텍처입니다.
 
 ```mermaid
-graph TD
-  %% Style Definitions
-  classDef root fill:#2c3e50,stroke:#2c3e50,color:white,font-weight:bold,rx:10,ry:10;
-  classDef goal fill:#e7f1ff,stroke:#0056b3,color:#0056b3,rx:5,ry:5;
-  classDef value fill:#d4edda,stroke:#155724,color:#155724,rx:5,ry:5;
-  classDef menu fill:#f8f9fa,stroke:#343a40,color:#343a40,font-weight:bold,rx:5,ry:5;
-  classDef func fill:#fff,stroke:#adb5bd,color:#495057,rx:2,ry:2,stroke-dasharray: 5 5;
-  classDef content fill:#fff,stroke:#dee2e6,color:#6c757d,rx:2,ry:2;
-
-  %% 1. Root: Project Definition
-  돈킴이(🪙🛡️ 돈킴이 프로젝트<br/>지능형 웹 기반 올인원 피싱 대응 플랫폼)
-
-  %% 2. Requirements & Purpose (from image_1.png)
-  subgraph Project_Rationale [프로젝트 선정 이유 및 목적]
+flowchart TB
+ subgraph Project_Rationale["프로젝트 선정 이유 및 목적"]
     direction LR
-    Goal1[점차 고도화되는 피싱위협] --> Value1[사용자를 보호하기 위해 기획된 지능형 웹 기반 플랫폼]
-    Goal2[통합형 방어 체계 부재] --> Value2[진단, 원인 분석, 사후 대처 통합 솔루션]
-    Goal3[사용자 맞춤형 정보 제공] --> Value3[ 파인튜닝된 AI 기반의 정밀 진단과 대화형으로 비전문가도 쉽게 피싱에 대응]
+        Value1["사용자를 보호하기 위해 기획된 지능형 웹 기반 플랫폼"]
+        Goal1["점차 고도화되는 피싱위협"]
+        Value2["진단, 원인 분석, 사후 대처 통합 솔루션"]
+        Goal2["통합형 방어 체계 부재"]
+        Value3["파인튜닝된 AI 기반의 정밀 진단과 대화형 챗봇 상담을 결합하여 비전문가도 쉽게 피싱에 대응"]
+        Goal3["사용자 맞춤형 정보 제공"]
   end
-  Project_Rationale -.-> 돈킴이
-
-  %% 3. Main Menu Structure (Depth 1) (from image_2.png)
-  돈킴이 ===> Menu1(📊 대시보드)
-  돈킴이 ===> Menu2(🔍 진단 및 조회 센터)
-  돈킴이 ===> Menu4(👤 마이 페이지)
-
-  %% 4. Detailed Functions (Depth 2) & Content Areas (from image_2.png)
-  
-  %% Diagnosis Center Details (이미지/음성 분리)
-  subgraph DiagnosticsCenter [진단 및 조회 센터]
-    Menu2 --> Sub1[🔗 URL 피싱 분석]
-    Menu2 --> Sub2[📱 전화번호 조회]
-    Menu2 --> Sub3[🖼️ 이미지 피싱 분석] 
-    Menu2 --> Sub4[🎙️ 음성 녹음 검사]
-
-    Sub1 --> Sub1_C[선택 기능 입력 폼, 결과 및 안내 문구 표시]
+ subgraph DiagnosticsCenter["진단 및 조회 센터"]
+        Sub1["🔗 URL 피싱 분석"]
+        Menu2("🔍 진단 및 조회 센터")
+        Sub2["📱 전화번호 조회"]
+        Sub3["🖼️ 이미지 피싱 분석"]
+        Sub4["🎙️ 음성 녹음 검사"]
+        Sub1_C["선택 기능 입력 폼, 결과 및 안내 문구 표시"]
+        Sub3_C["OCR 기능으로 이미지 제출 및 진단"]
+        Sub4_C["STT 기능으로 음성 검사 및 진단"]
+  end
+ subgraph MyPage["마이 페이지"]
+        Sub6["ℹ️ 내 정보"]
+        Menu4("👤 마이 페이지")
+        Sub7["📜 분석 이력 조회"]
+        Sub8["💬 대화 이력 조회"]
+        Sub6_C["사용자 정보 보기"]
+        Sub7_C["조회 내역 보기"]
+        Sub8_C["AI 대화 내역 보기"]
+  end
+    Goal1 --> Value1
+    Goal2 --> Value2
+    Goal3 --> Value3
+    Project_Rationale -.-> 돈킴이("🪙🛡️ 돈킴이 프로젝트<br>지능형 웹 기반 올인원 피싱 대응 플랫폼")
+    돈킴이 ===> Menu1(" 홈") & Menu2 & Menu4
+    Menu2 --> Sub1 & Sub2 & Sub3 & Sub4
+    Sub1 --> Sub1_C
     Sub2 --> Sub1_C
-    Sub3 --> Sub3_C[OCR 기능으로 이미지 제출 및 진단]
-    Sub4 --> Sub4_C[STT 기능으로 음성 검사 및 진단]
-  end
+    Sub3 --> Sub3_C
+    Sub4 --> Sub4_C
+    Menu4 --> Sub6 & Sub7 & Sub8
+    Sub6 --> Sub6_C
+    Sub7 --> Sub7_C
+    Sub8 --> Sub8_C
+    Menu1 --> Sub11["📋Web 설명"]
+    Sub11 --> Sub11_C["최근 7일간 특정 신고 번호 순위도"]
 
-
-
-  %% My Page Details
-  subgraph MyPage [마이 페이지]
-    Menu4 --> Sub6[ℹ️ 내 정보]
-    Menu4 --> Sub7[📜 분석 이력 조회]
-    Menu4 --> Sub8[💬 대화 이력 조회]
-
-    Sub6 --> Sub6_C[사용자 정보 보기]
-    Sub7 --> Sub7_C[조회 내역 보기]
-    Sub8 --> Sub8_C[AI 대화 내역 보기]
-  end
-
-%% Dashboard Details
-  subgraph Dashboard [대시보드]
-    Menu1 --> Sub11[📈진단 통계 및 트렌드 확인]
-
-    Sub11 --> Sub11_C[ 최근 7일간 특정 신고 번호 순위도]
-  end
-
-  %% Formatting and Styling Assignments
-  class 돈킴이 root;
-  class Goal1,Goal2,Goal3 goal;
-  class Value1,Value2,Value3 value;
-  class Menu1,Menu2,Menu4 menu;
-  class Sub1,Sub2,Sub3,Sub4,Sub6,Sub7,Sub8,Sub11 func;
-  class Sub1_C,Sub3_C,Sub4_C,Sub6_C,Sub7_C,Sub8_C,Sub11_C content;
+     돈킴이:::root
+     Goal1:::goal
+     Value1:::value
+     Goal2:::goal
+     Value2:::value
+     Goal3:::goal
+     Value3:::value
+     Menu1:::menu
+     Menu2:::menu
+     Menu4:::menu
+     Sub1:::func
+     Sub2:::func
+     Sub3:::func
+     Sub4:::func
+     Sub1_C:::content
+     Sub3_C:::content
+     Sub4_C:::content
+     Sub6:::func
+     Sub7:::func
+     Sub8:::func
+     Sub6_C:::content
+     Sub7_C:::content
+     Sub8_C:::content
+     Sub11:::func
+     Sub11_C:::content
+    classDef root fill:#2c3e50,stroke:#2c3e50,color:white,font-weight:bold,rx:10,ry:10
+    classDef goal fill:#e7f1ff,stroke:#0056b3,color:#0056b3,rx:5,ry:5
+    classDef value fill:#d4edda,stroke:#155724,color:#155724,rx:5,ry:5
+    classDef menu fill:#f8f9fa,stroke:#343a40,color:#343a40,font-weight:bold,rx:5,ry:5
+    classDef func fill:#fff,stroke:#adb5bd,color:#495057,rx:2,ry:2,stroke-dasharray: 5 5
+    classDef content fill:#fff,stroke:#dee2e6,color:#6c757d,rx:2,ry:2
 ```
 ## 3.  핵심 서비스 흐름 (Sequence Diagram)
 
