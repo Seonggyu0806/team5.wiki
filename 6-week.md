@@ -98,6 +98,30 @@ riskScore?: number  // TODO [백엔드 연동]: riskScore(0~100) 추가 필요
 
 > `@Transactional(readOnly = true)` — 조회 전용 트랜잭션 (성능 최적화)
 
-## STT(Speech to text) 기능 구현
+## STT(Speech to text) 기능 
 
-## OCR(Optical Character Recognition) 기능 구현
+보이스피싱 의심 통화 녹음 파일에서 대화 내용을 텍스트로 추출하기 위해 기능 구현
+
+** 사용 기술 **
+
+Naver Cloud Clova Speech Recognition API
+
+**주요 서비스 (`SttService`) 핵심 로직:**
+  * `RestTemplate`을 활용하여 파일을 `APPLICATION_OCTET_STREAM` 형태로 분할 전송합니다.
+  * 보이스피싱 대응에 맞춰 언어 설정을 한국어(`Kor`)로 특화하여 인식률을 높였습니다.
+  * 대용량 파일 처리를 위해 `application.properties`에 `max-file-size=10MB` 설정을 추가하여 서버 입구컷 에러를 방지했습니다.
+
+
+
+## OCR(Optical Character Recognition) 기능
+
+문자 메시지나 가짜 은행 앱의 캡처 화면에서 텍스트 단서를 찾아내기 위해 기능 구현
+
+** 사용 기술 **
+
+Google Cloud Vision API
+
+**주요 서비스 (`OcrService`) 핵심 로직:**
+  * `MultipartFile`로 들어온 이미지를 구글 API가 읽을 수 있도록 `Base64` 문자열로 암호화(인코딩)하여 전송합니다.
+  * 구글이 응답한 방대한 JSON 데이터 속에서, 전체 문장이 합쳐져 있는 `fullTextAnnotation` 필드의 데이터만 쏙 뽑아내어 정제된 텍스트(String)로 반환합니다.
+  * 사진에 글자가 없을 경우를 대비한 방어 로직(`isEmpty()`)을 추가하여 서버 오류를 방지했습니다.
