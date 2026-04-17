@@ -97,3 +97,7 @@ riskScore?: number  // TODO [백엔드 연동]: riskScore(0~100) 추가 필요
 > `@Transactional` — DB 작업 중 오류 발생 시 자동 롤백
 
 > `@Transactional(readOnly = true)` — 조회 전용 트랜잭션 (성능 최적화)
+
+## STT(Speech to text) 기능 구현
+
+## OCR(Optical Character Recognition) 기능 구현
