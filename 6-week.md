@@ -106,7 +106,11 @@ riskScore?: number  // TODO [백엔드 연동]: riskScore(0~100) 추가 필요
 
 Naver Cloud Clova Speech Recognition API
 
-**주요 서비스 (`SttService`) 핵심 로직:**
+**처리 흐름 ** 
+
+음성 파일(.mp3, .m4a) 업로드 ➡️ 바이트 배열 변환 ➡️ Naver API 호출 ➡️ 대본 텍스트 추출
+
+**주요 서비스 (`SttService`) 핵심 로직 **
   * `RestTemplate`을 활용하여 파일을 `APPLICATION_OCTET_STREAM` 형태로 분할 전송합니다.
   * 보이스피싱 대응에 맞춰 언어 설정을 한국어(`Kor`)로 특화하여 인식률을 높였습니다.
   * 대용량 파일 처리를 위해 `application.properties`에 `max-file-size=10MB` 설정을 추가하여 서버 입구컷 에러를 방지했습니다.
@@ -121,7 +125,11 @@ Naver Cloud Clova Speech Recognition API
 
 Google Cloud Vision API
 
-**주요 서비스 (`OcrService`) 핵심 로직:**
+** 처리 흐름 ** 
+
+캡처 이미지 업로드 ➡️ Base64 인코딩 ➡️ Google API 호출 ➡️ 문서 텍스트 추출
+
+**주요 서비스 (`OcrService`) 핵심 로직 **
   * `MultipartFile`로 들어온 이미지를 구글 API가 읽을 수 있도록 `Base64` 문자열로 암호화(인코딩)하여 전송합니다.
   * 구글이 응답한 방대한 JSON 데이터 속에서, 전체 문장이 합쳐져 있는 `fullTextAnnotation` 필드의 데이터만 쏙 뽑아내어 정제된 텍스트(String)로 반환합니다.
   * 사진에 글자가 없을 경우를 대비한 방어 로직(`isEmpty()`)을 추가하여 서버 오류를 방지했습니다.
