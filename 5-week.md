@@ -27,8 +27,10 @@
 회원가입, 로그인, 로그아웃, 내 정보 조회, 회원 탈퇴 기능을 담당하는 도메인입니다.
 
 ---
-
 **패키지 구조**
+
+```markdown
+
 
 com.phishing
 ├── domain/
@@ -39,6 +41,8 @@ com.phishing
 └── UserDto.java
 
 ---
+
+```
 
 **도메인 (User.java)**
 
