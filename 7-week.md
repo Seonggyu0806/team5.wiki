@@ -19,5 +19,6 @@
 > **💡 아키텍처 설계 포인트 (Hybrid Pipeline):** > 무거운 파일 분석을 OpenAI에 전담시키지 않고, **텍스트 추출(빠르고 저렴한 Naver/Google)**과 **문맥 판별(똑똑한 OpenAI)** 역할을 분리하여 서버 성능, 처리 속도, 비용을 모두 최적화했습니다.
 
 
-[team5.pptx](https://github.com/user-attachments/files/27038193/team5.pptx)
+[team5.pptx](https://github.com/user-attachments/files/27038405/team5.pptx)
+
 
