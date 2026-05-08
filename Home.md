@@ -27,3 +27,4 @@
 * [💻 핵심 서비스 흐름도](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%95%B5%EC%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84-sequence-diagram)
 * [🗄️ 백엔드 API 명세서](https://www.notion.so/API-322fc91a1e9280aa8b1bd86be563b7f6)
 * [💾 DB스키마 ](https://www.erdcloud.com/d/uDYqZgBZMGk7EZ2nf)
+
