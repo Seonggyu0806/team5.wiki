@@ -1,9 +1,9 @@
-## 9주차 작업 진행 상황
+# 9주차 작업 진행 상황
 
-### 1. 프론트엔드 (Front-end)
+## 1. 프론트엔드 (Front-end)
 * UI/UX 업데이트 및 수정 작업 완료
 
-### 2. API 연동 (Front-end ↔ Back-end)
+## 2. API 연동 (Front-end ↔ Back-end)
 * **로그인 API:** 연동 성공 및 테스트 완료
 * **회원가입 API:** 연동 성공 및 테스트 완료
 
