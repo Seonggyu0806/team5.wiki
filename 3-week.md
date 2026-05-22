@@ -44,7 +44,7 @@
 
 
 ## 스키마 테이블 (ERD)
-*()`)*
+*(https://www.erdcloud.com/)`)*
 
 ---
 
