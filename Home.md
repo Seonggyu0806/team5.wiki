@@ -20,10 +20,8 @@
 * **Backend:** 최유진,한태경
 * **AI/Data:** 박성규,송용욱,최유진,한태경
 
-## 위키 목차 (Wiki Index)
-상세한 프로젝트 문서는 아래 링크에서 확인할 수 있습니다.
 
-# Donkimmi 프로젝트 주차별 작업 로그
+# Donkimmi 프로젝트 목차 작업 로그
 
 | 주차 | 위키 링크 | 주요 작업 내용 (요약) |
 | :---: | :--- | :--- |
@@ -39,11 +37,10 @@
 | **10주차**| [🔗 10-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/10-week) | 서버 연동 디버깅 및 전화번호 진단 고도화 |
 | **11주차**| [🔗 11-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/11-week) | |
 | **12주차**| [🔗 12-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/12-week) | |
-| **13주차**| [🔗 12-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/13-week) | |
-| **14주차**| [🔗 12-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/14-week) | |
-
-* [📝기획 및 요구사항 정의서](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C--sequence-diagram)
-* [💻 핵심 서비스 흐름도](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%95%B5%EC%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84-sequence-diagram)
-* [🗄️ 백엔드 API 명세서](https://www.notion.so/API-322fc91a1e9280aa8b1bd86be563b7f6)
-* [💾 DB스키마 ](https://www.erdcloud.com/d/uDYqZgBZMGk7EZ2nf)
+| **13주차**| [🔗 13-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/13-week) | |
+| **14주차**| [🔗 14-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/14-week) | |
+| **📝기획 및 요구사항**| [🔗 요구사항 바로가기](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C--sequence-diagram) | 기획 및 요구사항 |
+| **💻핵심 서비스 흐름도**| [🔗 흐름도 바로가기](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%95%B5%EC%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84-sequence-diagram) |핵심 서비스 흐름도|
+| **🗄️백엔드 API 명세서**| [🔗 API 바로가기](https://www.notion.so/API-322fc91a1e9280aa8b1bd86be563b7f6) |백엔드 API 명세서|
+| **💾DB스키마**| [🔗 DB스키마 바로가기](https://www.erdcloud.com/d/uDYqZgBZMGk7EZ2nf) |DB스키마|
 
