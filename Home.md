@@ -35,7 +35,7 @@
 | **8주차** | [🔗 8-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/8-week) | 중간 발표 |
 | **9주차** | [🔗 9-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/9-week) | EC2 서버 개방 및 프론트-백 연동 준비 |
 | **10주차**| [🔗 10-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/10-week) | 서버 연동 디버깅 및 전화번호 진단 고도화 |
-| **11주차**| [🔗 11-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/11-week) | |
+| **11주차**| [🔗 11-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/11-week) | 배포 준비 및 주요 기능/버그 수정 |
 | **12주차**| [🔗 12-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/12-week) | |
 | **13주차**| [🔗 13-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/13-week) | |
 | **14주차**| [🔗 14-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/14-week) | |
