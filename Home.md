@@ -39,6 +39,7 @@
 | **12주차**| [🔗 12-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/12-week) | |
 | **13주차**| [🔗 13-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/13-week) | 프론트/백엔드 연동 작업 버그 수정 |
 | **14주차**| [🔗 14-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/14-week) |최종 연동 작업|
+| **15주차**| [🔗 15-week 바로가기](https://github.com/Seonggyu0806/team5/wiki/15-week) | |
 | **📝기획 및 요구사항**| [🔗 요구사항 바로가기](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C--sequence-diagram) | 기획 및 요구사항 |
 | **💻핵심 서비스 흐름도**| [🔗 흐름도 바로가기](https://github.com/Seonggyu0806/team5/wiki/2-week#2--%ED%95%B5%EC%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84-sequence-diagram) |핵심 서비스 흐름도|
 | **🗄️백엔드 API 명세서**| [🔗 API 바로가기](https://www.notion.so/API-_-ver-334fc91a1e928009a9d3c9aea1cb5c74?source=copy_link) |백엔드 API 명세서|
