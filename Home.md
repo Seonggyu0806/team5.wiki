@@ -8,12 +8,6 @@
 * **실시간 피싱 탐지:** AI 모델을 통한 웹사이트 및 URL 위험도 분석
 * **직관적인 모니터링:** 사용자가 쉽게 위험 요소를 파악할 수 있는 대시보드 제공
 
-##  기술 스택 (Tech Stack)
-* **Frontend:** Vue.js, React
-* **Backend:** Spring Boot
-* **Architecture:** Mermaid
-* **Version Control:** GitHub
-* **ETC:** Notion, Discord
 
 ##  팀원 (Team)
 * **Frontend:** 박성규,송용욱
