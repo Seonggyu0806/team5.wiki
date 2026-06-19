@@ -17,3 +17,8 @@ ppt: [GPT를 활용한 소프트웨어 개발 캡스톤 디자인 (최종수정�
 
 
 [피싱 음성.mp3](https://github.com/user-attachments/files/29119789/default.mp3)
+
+
+파일저장
+
+[테스트용 자료.zip](https://github.com/user-attachments/files/29119904/default.zip)
