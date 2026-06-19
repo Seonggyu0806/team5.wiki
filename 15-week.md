@@ -22,3 +22,9 @@ ppt: [GPT를 활용한 소프트웨어 개발 캡스톤 디자인 (최종수정�
 파일저장
 
 [테스트용 자료.zip](https://github.com/user-attachments/files/29119904/default.zip)
+
+정상 링크 : https://www.naver.com/
+피싱 링크 : http://203.85.12.77/secure/login.php
+
+피싱 전화번호 : 111-1111-1111
+
