@@ -8,6 +8,8 @@ ppt: [GPT를 활용한 소프트웨어 개발 캡스톤 디자인 (최종수정�
 관리자 주소: https://team5-ktzh.vercel.app/admin 
 
 테스트용 자료
+
+
 <img width="290" height="538" alt="KakaoTalk_20260618_123204143_01" src="https://github.com/user-attachments/assets/7ae177b9-e1ae-42a1-bfe3-e087496ecd78" />
 
 
